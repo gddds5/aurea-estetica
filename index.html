@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="it">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="description" content="Trattamenti viso e corpo in una cabina riservata, su appuntamento a Firenze.">
+ <title>Aurea · Atelier di estetica a Firenze</title>
+ <link rel="icon" href="./icon.png">
+ <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="aurea" id="inizio">
+
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="site-header"><a href="#inizio" class="brand"><span class="monogram" aria-hidden="true">AU</span><span>Aurea</span></a><button type="button" class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button><nav id="primary-nav" aria-label="Navigazione principale"><a href="#studio">Lo spazio</a><a href="#listino">Listino</a><a href="#contatti">Contatti</a></nav><a class="button" href="#prenota">Prenota<span class="arrow" aria-hidden="true">↗</span></a></header>
+<main id="main">
+ <section class="hero" aria-labelledby="titolo"><figure class="hero-photo"><img src="./hero.webp" alt="Cabina di estetica in travertino con lettino color avorio" width="720" height="720" fetchpriority="high"></figure><div class="hero-copy"><p class="eyebrow">Atelier di estetica <span>·</span> Firenze</p><h1 id="titolo"><span>La cura,</span><em>in privato.</em></h1><p class="hero-lead">Trattamenti viso e corpo in una cabina riservata, su appuntamento a Firenze.</p><div class="hero-actions"><a class="button" href="#prenota">Prenota un appuntamento<span class="arrow" aria-hidden="true">↗</span></a> <a class="underlink" href="#listino">Scopri il listino</a></div></div></section><section class="story section" id="studio" aria-labelledby="story-title">
+ <figure class="story-photo"><img src="./story.webp" alt="Sieri color ambra e teli su un piano in pietra" width="720" height="720" loading="lazy" decoding="async"></figure>
+ <div class="story-copy reveal"><p class="eyebrow">Lo spazio</p><h2 id="story-title">Prima il tempo di ascoltare.</h2><p>La prima seduta comincia con una breve consulenza su abitudini, sensibilità e preferenze. Da lì scegliamo il trattamento e i passaggi da fare in cabina.</p><a class="underlink" href="#contatti">Orari e contatti <span class="arrow" aria-hidden="true">↗</span></a></div>
+</section><section class="catalogue section accordion" id="listino" aria-labelledby="menu-title">
+ <div class="catalogue-heading reveal"><p class="eyebrow">Servizi e prezzi</p><h2 id="menu-title">Trattamenti su appuntamento</h2></div>
+ <div class="catalogue-grid"><details class="catalogue-group" open><summary><h3>Viso</h3><span aria-hidden="true">+</span></summary><ul><li class="catalogue-item">
+ <div><h4>Viso Signature</h4><p>Detersione, maschera su misura e massaggio.</p></div>
+ <div class="item-meta"><strong>85 €</strong><small>70 min</small></div>
+ <a class="quick-book" href="#prenota" data-service="0" aria-label="Prenota Viso Signature"><span class="arrow" aria-hidden="true">↗</span></a>
+ </li><li class="catalogue-item">
+ <div><h4>Viso Idratazione</h4><p>Trattamento delicato e maschera idratante.</p></div>
+ <div class="item-meta"><strong>62 €</strong><small>50 min</small></div>
+ <a class="quick-book" href="#prenota" data-service="1" aria-label="Prenota Viso Idratazione"><span class="arrow" aria-hidden="true">↗</span></a>
+ </li></ul></details><details class="catalogue-group" ><summary><h3>Corpo</h3><span aria-hidden="true">+</span></summary><ul><li class="catalogue-item">
+ <div><h4>Scrub e olio</h4><p>Esfoliazione delicata con applicazione di olio.</p></div>
+ <div class="item-meta"><strong>65 €</strong><small>50 min</small></div>
+ <a class="quick-book" href="#prenota" data-service="2" aria-label="Prenota Scrub e olio"><span class="arrow" aria-hidden="true">↗</span></a>
+ </li><li class="catalogue-item">
+ <div><h4>Massaggio corpo</h4><p>Manualità lente e pressione concordata.</p></div>
+ <div class="item-meta"><strong>75 €</strong><small>60 min</small></div>
+ <a class="quick-book" href="#prenota" data-service="3" aria-label="Prenota Massaggio corpo"><span class="arrow" aria-hidden="true">↗</span></a>
+ </li></ul></details><details class="catalogue-group" ><summary><h3>Consulenza</h3><span aria-hidden="true">+</span></summary><ul><li class="catalogue-item">
+ <div><h4>Prima visita estetica</h4><p>Un incontro per scegliere il trattamento.</p></div>
+ <div class="item-meta"><strong>30 €</strong><small>30 min</small></div>
+ <a class="quick-book" href="#prenota" data-service="4" aria-label="Prenota Prima visita estetica"><span class="arrow" aria-hidden="true">↗</span></a>
+ </li></ul></details></div>
+ 
+ </section><section class="booking section" id="prenota" aria-labelledby="book-title">
+ <div class="booking-copy"><p class="eyebrow">Prenotazioni</p><h2 id="book-title">Scegli il tuo momento.</h2><p>Lun–sab, 09:00–19:00</p><p class="muted">Scegli servizio, data e orario per prenotare.</p></div>
+ <div class="booking-card">
+ <ol class="steps" aria-label="Fasi della prenotazione"><li aria-current="step">Disponibilità</li><li>Dati </li><li>Riepilogo</li></ol>
+ <form id="booking-form" autocomplete="off" method="dialog">
+ <div class="form-step" data-page="0">
+ <h3 tabindex="-1">Scegli servizio e orario</h3>
+ <label>Servizio<select id="service" required><option value="">Seleziona un servizio</option><option value="0">Viso Signature</option><option value="1">Viso Idratazione</option><option value="2">Scrub e olio</option><option value="3">Massaggio corpo</option><option value="4">Prima visita estetica</option></select></label>
+ <p id="service-info" class="muted" aria-live="polite"></p>
+ <label>Operatore<select id="operator"><option>Prima disponibilità</option><option>Clara</option><option>Viola</option></select></label>
+ <label>Data<input id="date" type="date" required></label>
+ <label>Orario disponibile<select id="time" required><option value="">Seleziona una data</option></select></label>
+ <p class="muted" id="availability" aria-live="polite"></p>
+ <button class="button" type="button" data-next>Continua <span class="arrow" aria-hidden="true">↗</span></button>
+ </div>
+ <div class="form-step" data-page="1" hidden>
+ <h3 tabindex="-1">Inserisci i tuoi dati</h3>
+ <label>Nome<input id="guest-name" minlength="2" maxlength="70" placeholder="Ospite " required></label>
+ <label>Email<input id="guest-email" type="email" placeholder="ospite@example.com" maxlength="120" required></label>
+ 
+ <button type="button" class="underlink fill-auto" id="fill-auto">Compila automaticamente</button>
+ <div class="form-actions"><button type="button" class="underlink" data-back>Indietro</button><button type="button" class="button" data-next>Rivedi <span class="arrow" aria-hidden="true">↗</span></button></div>
+ </div>
+ <div class="form-step" data-page="2" hidden>
+ <h3 tabindex="-1">Controlla il riepilogo</h3><dl class="summary" id="booking-summary"></dl>
+ <div class="form-actions"><button class="underlink" type="button" data-back>Modifica</button><button class="button" type="submit">Conferma prenotazione <span class="arrow" aria-hidden="true">↗</span></button></div>
+ </div>
+ <div class="form-step confirmation" data-page="3" hidden>
+ <h3 tabindex="-1">Prenotazione confermata</h3><p role="status">La prenotazione è stata completata.</p>
+ <button class="button" type="button" id="restart">Nuova <span class="arrow" aria-hidden="true">↗</span></button>
+ </div>
+ </form>
+ </div>
+</section><section class="contact section" id="contatti" aria-labelledby="contact-title">
+ <div><p class="eyebrow">Firenze</p><h2 id="contact-title">Orari e contatti</h2><p class="hours">Lun–sab, 09:00–19:00</p>
+ <p class="muted">Contattaci per informazioni e disponibilità.</p>
+ <div class="contact-links"><a class="underlink" href="#contatti" data-channel="Telefono">Telefono <span class="arrow" aria-hidden="true">↗</span></a><a class="underlink" href="#contatti" data-channel="WhatsApp">WhatsApp <span class="arrow" aria-hidden="true">↗</span></a></div>
+ </div>
+ <form id="contact-form" method="dialog" autocomplete="off">
+ <h3>Scrivi un messaggio</h3>
+ <p class="muted">Compila il modulo e ti risponderemo appena possibile.</p>
+ <div class="form-row"><label>Nome<input minlength="2" maxlength="70" placeholder="Ospite " required></label><label>Email<input type="email" maxlength="120" placeholder="ospite@example.com" required></label></div>
+ <label><span>Telefono <small class="muted">(facoltativo)</small></span><input type="tel" inputmode="tel" maxlength="20" pattern="[+0-9 ]{5,20}" placeholder="000 000 0000"></label>
+ <label>Messaggio<textarea minlength="5" rows="3" maxlength="500" required></textarea></label>
+ <button class="button" type="submit">Simula invio <span class="arrow" aria-hidden="true">↗</span></button>
+ <p id="contact-status" class="contact-status" role="status" hidden></p>
+ </form>
+ </section>
+ <dialog id="channel-dialog" aria-labelledby="channel-title"><form method="dialog">
+ <button class="dialog-close" aria-label="Chiudi" value="close">×</button>
+ <h3 id="channel-title"></h3><p id="channel-description"></p>
+ <button class="button" value="close">Torna al sito <span class="arrow" aria-hidden="true">↗</span></button>
+ </form></dialog>
+</main>
+<footer class="footer"><a href="#inizio" class="brand"><span class="monogram" aria-hidden="true">AU</span><span>Aurea</span></a><p>Firenze · Lun–sab, 09:00–19:00<br>Servizi su appuntamento</p><a class="underlink" href="#inizio">Torna su ↑</a></footer>
+<noscript><p class="no-script">Per re prenotazioni e contatti, attiva JavaScript.</p></noscript>
+<script src="./config.js" defer></script>
+<script src="./app.js" defer></script>
+</body>
+</html>
